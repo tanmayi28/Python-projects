@@ -1,0 +1,34 @@
+def cal_grade(percent):
+    if percent>90:
+        print("student got A+ grade")
+    elif (90>=percent>80):
+        print("student got A grade")
+    elif (80>=percent>70):
+        print("student got B+ grade")
+    elif (70>=percent>60):
+        print("student got B grade")
+    elif (60>=percent>50):
+        print("student got C grade")
+    elif (50>=percent>40): 
+        print("student got D grade")
+    else:
+        print("student is failed,better luck next time")
+    
+while True:
+    print("enter marks out of 100 for 3 subjects ")
+    sub1=float(input("enter marks of subject1:"))
+    sub2=float(input("enter marks of subject2:"))
+    sub3=float(input("enter marks of subject3:"))
+    
+    total=(sub1+sub2+sub3)
+    percent = total/3
+    
+    print(f"Total marks: ",total,"/300")
+    print("Percentage: ",percent)
+    grade=cal_grade(percent)
+    
+    
+    a=input("\ndo you want to continue? (yes/no): ")
+    if a!="yes":
+        print("thank you!!")
+        break
