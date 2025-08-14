@@ -1,0 +1,29 @@
+elements=[]
+n=int(input("enter the no.of elements: "))
+for i in range(0,n):
+    ele=int(input("enter element: "))
+    elements.append(ele)
+print(elements)
+elements.sort()
+print(elements)
+n2=int(input("enter no. to be found:"))
+left=0
+right=len(elements)-1
+found = False
+while left<=right:
+    
+    mid=(left+right)//2
+    
+    if elements[mid]==n2:
+        print(n2, "is found at index", mid)
+        found = True
+        break
+        
+    if elements<[mid]<n2:
+        left=id+1
+        
+    if elements[mid]>n2:
+        right=mid-1
+
+if found==False:
+    print("element not found")
