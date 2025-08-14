@@ -1,0 +1,16 @@
+elements = []
+n=int(input("enter no. of elements: "))
+for i in range(n):
+    ele=int(input("enter element"))
+    elements.append(ele) 
+print(elements)
+
+n1 = int(input("enter ACC.ID to be selected: "))
+found = False
+for i in range(n):
+    if n1==elements[i]:
+        print(n1, "found at index",i)
+        found = True
+        break
+if not found:
+    print(n1,"not found")
